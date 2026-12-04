@@ -1,0 +1,16 @@
+/* Náhled „kovová větev“ (Tree House Web). Fixní canvas s chromovou větví vede přes celou stránku,
+   barva světla se mění podle sekce (zlatá → zelená → modrá). Bez WebGL zůstává statická SVG větev. */
+:root{--tint:rgba(255,180,84,.20)}
+body{background:#07100d}
+.tint{position:fixed;inset:0;z-index:-4;pointer-events:none;
+  background:radial-gradient(ellipse 80% 70% at 78% 22%,var(--tint),transparent 72%),radial-gradient(ellipse 70% 60% at 12% 88%,var(--tint),transparent 72%)}
+#scene{z-index:-3;background:transparent}
+/* závoj za textem: v hero zleva, po odscrollování rovnoměrně, aby chrom nerušil čtení */
+.veil{background:linear-gradient(90deg,rgba(5,10,8,.74) 0%,rgba(5,10,8,.46) 42%,rgba(5,10,8,.06) 74%,transparent 100%)}
+.veil::after{background:rgba(4,9,7,.30)}
+.no-webgl .veil{background:linear-gradient(180deg,rgba(5,10,8,.35),rgba(5,10,8,.65))}
+.fallback-branch{display:none;position:fixed;right:0;top:0;height:100vh;width:min(46vw,380px);z-index:-3;opacity:.85;pointer-events:none;filter:drop-shadow(0 0 28px rgba(255,180,84,.3))}
+.no-webgl .fallback-branch{display:block}
+h1,h2,h3{text-shadow:0 2px 24px rgba(0,0,0,.55)}
+@media(max-width:1000px){.veil{background:linear-gradient(180deg,rgba(5,10,8,.66),rgba(5,10,8,.54) 60%,rgba(5,10,8,.68))}}
+@media print{.tint,.fallback-branch{display:none!important}}
