@@ -15,6 +15,7 @@ window.ESHOP_CONFIG = {
     "najdi-sebe": "",          // Jak najít sám sebe – 249 Kč
     "penize": "",              // Peníze pod kontrolou – 249 Kč
     "prokrastinace": "",       // Jak přestat prokrastinovat – 249 Kč
-    "uceni": ""                // Jak se učit rychleji – 249 Kč
+    "uceni": "",               // Jak se učit rychleji – 249 Kč
+    "balicek": ""              // Balíček všech 6 e-booků – 1 190 Kč (stránka /ebooky/)
   }
 };
