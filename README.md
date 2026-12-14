@@ -18,7 +18,7 @@ Jednoduchý český e-shop se šesti e-booky, bez buildu. Živě: https://pokorn
 
 - `eshop/index.html` – katalog, `eshop/<produkt>.html` – detail každého e-booku
 - `eshop/dekujeme.html` – poděkování po zaplacení
-- `eshop/obchodni-podminky.html`, `eshop/odstoupeni.html` – právní stránky (údaje prodávajícího jsou označené `[doplnit]`)
+- `eshop/obchodni-podminky.html`, `eshop/odstoupeni.html` – právní stránky (prodávající: Radovan Pokorný, fyzická osoba bez IČO)
 
 ### Kam vložit PayPal odkazy
 
@@ -30,4 +30,4 @@ Otevři soubor **`eshop/config.js`** a do pole `paypal` vlož ke každému produ
       ...
     }
 
-Funguje odkaz `paypal.me` (s částkou) i odkaz z PayPal tlačítka „Buy Now“. Dokud je pole prázdné (`""`), tlačítko **Koupit** ukáže hlášku „Prodej se brzy spouští“ a e-mail pro předobjednávku. V PayPalu nastav návratovou adresu po platbě na `…/eshop/dekujeme.html`.
+Aktuálně jsou vyplněné PayPal Payments Standard odkazy (`_xclick`) s návratem na `eshop/dekujeme.html`; tlačítka Koupit jsou odkazy přímo na PayPal. Funguje i odkaz `paypal.me` (s částkou) nebo odkaz z PayPal tlačítka „Buy Now“. Dokud je pole prázdné (`""`), tlačítko **Koupit** ukáže hlášku „Prodej se brzy spouští“ a e-mail pro předobjednávku. V PayPalu nastav návratovou adresu po platbě na `…/eshop/dekujeme.html`.
