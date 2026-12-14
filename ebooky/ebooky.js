@@ -12,7 +12,7 @@
     var url = safeUrl(links[btn.getAttribute("data-buy")]);
     var box = btn.closest(".buy");
     var note = box && box.querySelector("[data-buy-note]");
-    if (btn.tagName === "A") { if (!url) { btn.addEventListener("click", function (e) { e.preventDefault(); if (note) { note.hidden = false; } }); } return; }
+    if (btn.tagName === "A") { return; }
     btn.addEventListener("click", function () {
       if (url) { window.open(url, "_blank", "noopener"); }
       else if (note) { note.hidden = false; }

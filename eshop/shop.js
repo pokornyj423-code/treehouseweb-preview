@@ -13,7 +13,6 @@
     var box = btn.closest(".buy");
     var note = box && box.querySelector("[data-buy-note]");
     if (btn.tagName === "A") {
-      if (!url) { btn.addEventListener("click", function (e) { e.preventDefault(); if (note) { note.hidden = false; } }); }
       return;
     }
     btn.addEventListener("click", function () {
